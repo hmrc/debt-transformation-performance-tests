@@ -11,7 +11,7 @@ organization := "uk.gov.hmrc"
 organization := "uk.gov.hmrc"
 scalaVersion := "3.3.7"
 val scalaOptionSettings =
-  Seq("-no-indent", "-Yretain-trees", "-source:future-migration","-feature", "-language:postfixOps")
+  Seq("-no-indent", "-Yretain-trees", "-source:future-migration", "-feature", "-language:postfixOps")
 Test / testOptions := Seq.empty
 
 scalacOptions ++= scalaOptionSettings
