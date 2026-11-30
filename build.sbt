@@ -11,7 +11,7 @@ organization := "uk.gov.hmrc"
 organization := "uk.gov.hmrc"
 scalaVersion := "3.3.7"
 val scalaOptionSettings =
-  Seq("-no-indent", "-Yretain-trees", "-source:future-migration", "-feature", "-language:postfixOps")
+  Seq("-no-indent", "-Yretain-trees", "-Xfatal-warnings", "-source:future-migration", "-feature", "-language:postfixOps")
 Test / testOptions := Seq.empty
 
 scalacOptions ++= scalaOptionSettings
@@ -22,6 +22,7 @@ libraryDependencies ++= Dependencies.test
 dependencyOverrides ++= Dependencies.dependencyOverrides
 
 retrieveManaged := true
-initialCommands in console := "import uk.gov.hmrc.*"
-parallelExecution in Test := false
-publishArtifact in Test := true
+Compile / console / initialCommands := "import uk.gov.hmrc.*"
+Test / parallelExecution := false
+Test / publishArtifact := true
+
