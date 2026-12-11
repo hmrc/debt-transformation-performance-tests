@@ -8,12 +8,12 @@ resolvers += Resolver.url("gatling", url("https://search.maven.org/artifact/io.g
 
 ThisBuild / libraryDependencySchemes += "org.scala-lang.modules" %% "scala-xml" % VersionScheme.Always
 
-addSbtPlugin("io.gatling"    % "gatling-sbt"    % "4.18.1")
-addSbtPlugin("org.scalameta" % "sbt-scalafmt"   % "2.5.6")
+addSbtPlugin("io.gatling"    % "gatling-sbt"    % "4.21.0")
+addSbtPlugin("org.scalameta" % "sbt-scalafmt"   % "2.6.2")
 addSbtPlugin("uk.gov.hmrc"   % "sbt-auto-build" % "3.24.0")
 
 // To use this plugin, run: sbt dependencyUpdates
-addSbtPlugin("com.timushev.sbt" % "sbt-updates" % "0.7.0")
+addSbtPlugin("com.timushev.sbt" % "sbt-updates" % "0.7.1")
 
 /* Allows commands like `sbt dependencyBrowseGraph` to view the dependency graph locally. */
 addDependencyTreePlugin
