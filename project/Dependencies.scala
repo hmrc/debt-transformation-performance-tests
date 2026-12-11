@@ -4,12 +4,12 @@ object Dependencies {
 
   val test                = Seq(
     "uk.gov.hmrc"            %% "performance-test-runner" % "6.3.0" % Test,
-    "org.playframework"      %% "play-ahc-ws-standalone"  % "3.0.13" exclude ("org.scala-lang.modules", "scala-parser-combinators_3"),
-    "com.github.nscala-time" %% "nscala-time"             % "3.0.0",
+    "org.playframework"      %% "play-ahc-ws-standalone"  % "3.0.14" exclude ("org.scala-lang.modules", "scala-parser-combinators_3"),
+    "com.github.nscala-time" %% "nscala-time"             % "3.2.0",
     "com.github.mifmif"       % "generex"                 % "1.0.2",
-    "io.circe"               %% "circe-core"              % "0.14.16",
-    "io.circe"               %% "circe-generic"           % "0.14.16",
-    "io.circe"               %% "circe-parser"            % "0.14.16",
+    "io.circe"               %% "circe-core"              % "0.14.17",
+    "io.circe"               %% "circe-generic"           % "0.14.17",
+    "io.circe"               %% "circe-parser"            % "0.14.17",
     "com.typesafe.play"      %% "play-json"               % "2.10.8"
   )
   val dependencyOverrides = Seq(
